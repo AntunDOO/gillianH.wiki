@@ -1,0 +1,1 @@
+Slucajni odabir texta
